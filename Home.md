@@ -1,4 +1,5 @@
-# Bilibili Down Down Down! 之十万个为什么
+## 此处Wiki可能内容不够完善或已经过时，更多详情请参考[帮助文档](https://nicennnnnnnlee.github.io/BilibiliDown)
+# BilibiliDown 之十万个为什么
 
 + 使用非常规功能时，需要知道的一些配置
     + `config/app.config` - 配置文件
