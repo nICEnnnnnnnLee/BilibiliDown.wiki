@@ -1,4 +1,6 @@
-## 此处Wiki可能内容不够完善或已经过时，更多详情请参考[帮助文档](https://nicennnnnnnlee.github.io/BilibiliDown)
+<h3>
+此处Wiki可能内容不够完善或已经过时，更多详情请参考<a href="https://nicennnnnnnlee.github.io/BilibiliDown">帮助文档</a>
+</h3>
 # BilibiliDown 之十万个为什么
 
 + 使用非常规功能时，需要知道的一些配置
