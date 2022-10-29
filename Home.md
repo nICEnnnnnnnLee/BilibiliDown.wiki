@@ -1,6 +1,6 @@
-<h4>
+<div>
 此处Wiki可能内容不够完善或已经过时，更多详情请参考<a href="https://nicennnnnnnlee.github.io/BilibiliDown">帮助文档</a>
-</h4>
+</div>
 
 
 # BilibiliDown 之十万个为什么
