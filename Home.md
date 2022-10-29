@@ -73,7 +73,7 @@
     bilibili.name.format = avTitle-pDisplay-clipTitle-qn
     FLV==>                     av标题-pn2-视频小标题-80.flv
     bilibili.name.format = 开头av标题-pDisplay中间pAv-qn-pAv结尾
-    MP4==>                     开头av标题-pn2中间p1-80结尾.mp4
+    MP4==>                     开头av标题-pn2中间p1-80-p1结尾.mp4
     ```
 </details>
 
