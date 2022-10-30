@@ -5,7 +5,7 @@
 + 编辑`run-UI-debug-o.bat`
 ```
 cd /d %~dp0
-java -Dfile.encoding=utf-8 -jar INeedBiliAV.jar >> log.txt
+java -Dfile.encoding=utf-8 -jar INeedBiliAV.jar >> log.txt 2>&1
 pause
 ```
 主要是`>> log.txt`或者`> log.txt`,区别在于追加还是覆盖原log
