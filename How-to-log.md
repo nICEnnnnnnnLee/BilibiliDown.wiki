@@ -14,7 +14,7 @@ log内容可参考下一节的gif
 
 ## 直接复制命令行输出
 ![how-to-log.gif](https://gist.github.com/nICEnnnnnnnLee/57a8ecd4c533b28601f18f4fe51c3329/raw/cf8cd4abcd1d95d5296b9042bf3e84e0d5358c76/how-to-log-cut.gif)  
-+ Gif中, 原脚本`run-UI-debug.bar`系列替换为了`Double-Click-to-Run-for-Win-debug.bat`
++ Gif中, 原脚本`run-UI-debug.bat`系列替换为了`Double-Click-to-Run-for-Win-debug.bat`
 + 图片大小`3.09MB`，加载不了/加载不全请[下载](https://gist.github.com/nICEnnnnnnnLee/57a8ecd4c533b28601f18f4fe51c3329/raw/cf8cd4abcd1d95d5296b9042bf3e84e0d5358c76/how-to-log-cut.gif)到本地观看
 + Gif以双击`Double-Click-to-Run-for-Win-debug.bat`开头
 + 如何在控制栏选中大量文本
